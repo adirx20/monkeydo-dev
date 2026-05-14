@@ -1,0 +1,150 @@
+.credit-balance {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Compact pill in topbar */
+.credit-balance--compact {
+  padding: 6px var(--space-3);
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-banana-ring);
+  background:
+    linear-gradient(135deg, rgba(255, 215, 106, 0.1), transparent 60%),
+    var(--color-bg-surface);
+  box-shadow: inset 0 1px 0 rgba(255, 215, 106, 0.06);
+}
+
+.credit-balance__pulse {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-banana);
+  box-shadow: 0 0 0 4px var(--color-banana-soft);
+}
+
+.credit-balance__pulse--lg {
+  width: 12px;
+  height: 12px;
+  box-shadow: 0 0 0 7px var(--color-banana-soft);
+}
+
+.credit-balance--compact .credit-balance__value {
+  color: var(--color-banana-strong);
+  font-weight: var(--weight-bold);
+  font-size: var(--text-sm);
+}
+
+.credit-balance__unit {
+  color: var(--color-text-muted);
+  font-size: var(--text-xs);
+  letter-spacing: 0;
+}
+
+/* Full vault card */
+.credit-balance--full {
+  display: block;
+  padding: var(--space-7);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--color-banana-ring);
+  background:
+    radial-gradient(circle at 100% 0%, var(--color-banana-soft), transparent 55%),
+    radial-gradient(circle at 0% 100%, rgba(245, 184, 64, 0.08), transparent 60%),
+    linear-gradient(180deg, var(--color-bg-surface-raised), var(--color-bg-surface));
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow-glow-banana);
+}
+
+/* Banana stripe on the leading edge */
+.credit-balance--full::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: linear-gradient(
+    180deg,
+    var(--color-banana-strong),
+    var(--color-banana),
+    transparent
+  );
+  opacity: 0.85;
+}
+
+/* Subtle "vault door" pinstripe */
+.credit-balance--full::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    repeating-linear-gradient(
+      0deg,
+      transparent 0,
+      transparent 24px,
+      rgba(255, 215, 106, 0.025) 24px,
+      rgba(255, 215, 106, 0.025) 25px
+    );
+}
+
+.credit-balance__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-5);
+  position: relative;
+}
+
+.credit-balance__label {
+  font-size: var(--text-xs);
+  color: var(--color-banana);
+  letter-spacing: 0;
+  font-weight: var(--weight-semibold);
+}
+
+.credit-balance__amount {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-2);
+  margin-bottom: var(--space-6);
+  position: relative;
+}
+
+.credit-balance__value--lg {
+  font-size: var(--text-5xl);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--tracking-tight);
+  line-height: 1;
+  background: linear-gradient(140deg, var(--color-banana-strong), var(--color-banana));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: 0 0 32px rgba(255, 215, 106, 0.2);
+}
+
+.credit-balance__unit--lg {
+  font-size: var(--text-base);
+  color: var(--color-text-secondary);
+  font-weight: var(--weight-medium);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.credit-balance__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: var(--space-4);
+  border-top: 1px dashed var(--color-border-default);
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  position: relative;
+}
+
+.credit-balance__meta strong {
+  color: var(--color-text-primary);
+  font-weight: var(--weight-semibold);
+}

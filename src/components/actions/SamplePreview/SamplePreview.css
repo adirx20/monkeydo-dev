@@ -1,0 +1,92 @@
+.sample-preview {
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-lg);
+  background:
+    linear-gradient(180deg, var(--color-bg-surface-raised), var(--color-bg-surface));
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+.sample-preview__toggle {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+  background: transparent;
+  border: none;
+  color: var(--color-text-primary);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-semibold);
+  cursor: pointer;
+  text-align: start;
+  transition: background var(--duration-base) var(--ease-standard);
+}
+
+.sample-preview__toggle:hover,
+.sample-preview__toggle:focus-visible {
+  background: var(--color-bg-surface-hover);
+}
+
+.sample-preview__toggle-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border: 1px solid var(--color-banana-ring);
+  border-radius: var(--radius-pill);
+  background: var(--color-banana-soft);
+  color: var(--color-banana);
+  font-weight: var(--weight-bold);
+  font-size: var(--text-sm);
+  flex-shrink: 0;
+}
+
+.sample-preview__toggle-label {
+  flex: 1;
+}
+
+.sample-preview__toggle-hint {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+  font-weight: var(--weight-regular);
+}
+
+.sample-preview__body {
+  padding: 0 var(--space-5) var(--space-5);
+  border-top: 1px dashed var(--color-border-subtle);
+}
+
+.sample-preview__output {
+  margin: var(--space-4) 0 0;
+  padding: var(--space-4) var(--space-5);
+  background: var(--color-bg-base);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-md);
+  font-family: inherit;
+  font-size: var(--text-sm);
+  color: var(--color-text-primary);
+  line-height: var(--leading-relaxed);
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-height: 360px;
+  overflow-y: auto;
+}
+
+.sample-preview__note {
+  margin: var(--space-3) 0 0;
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+@media (max-width: 640px) {
+  .sample-preview__toggle {
+    flex-wrap: wrap;
+  }
+
+  .sample-preview__toggle-hint {
+    flex-basis: 100%;
+    margin-inline-start: 36px;
+  }
+}

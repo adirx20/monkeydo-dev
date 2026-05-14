@@ -1,0 +1,191 @@
+/* MonkeyDo design tokens — Premium Jungle Ops */
+
+:root {
+  /* Base — espresso floor + dark olive surfaces */
+  --color-bg-base: #0d0a07;
+  --color-bg-soft: #130f0a;
+  --color-bg-surface: #181d17;
+  --color-bg-surface-raised: #20271b;
+  --color-bg-surface-hover: #283021;
+  --color-bg-overlay: rgba(13, 10, 7, 0.78);
+
+  /* Aliases requested by spec */
+  --color-bg: var(--color-bg-base);
+  --color-surface: var(--color-bg-surface);
+  --color-surface-elevated: var(--color-bg-surface-raised);
+  --color-surface-strong: var(--color-bg-surface-hover);
+
+  /* Borders — warm cream tints + banana-tinted strong */
+  --color-border-subtle: rgba(220, 200, 160, 0.07);
+  --color-border-default: rgba(220, 200, 160, 0.12);
+  --color-border-strong: rgba(255, 215, 106, 0.32);
+  --color-border: var(--color-border-default);
+  --color-border-focus: var(--color-banana);
+
+  /* Text — bright warm cream */
+  --color-text-primary: #fff4df;
+  --color-text-secondary: #cdbb9c;
+  --color-text-muted: #9f8b70;
+  --color-text-faint: #5d4f40;
+  --color-text-inverse: #1a1207;
+  --color-text: var(--color-text-primary);
+  --color-text-soft: var(--color-text-muted);
+
+  /* Brand (primary) — banana yellow, deeper amber on hover */
+  --color-accent-primary: #ffd76a;
+  --color-accent-primary-strong: #f5b840;
+  --color-accent-primary-soft: rgba(255, 215, 106, 0.16);
+  --color-accent-primary-glow: rgba(255, 215, 106, 0.14);
+  --color-accent-primary-ring: rgba(255, 215, 106, 0.42);
+
+  --color-brand: var(--color-accent-primary);
+  --color-brand-strong: var(--color-accent-primary-strong);
+  --color-brand-soft: var(--color-accent-primary-soft);
+  --color-brand-ring: var(--color-accent-primary-ring);
+
+  /* Banana — same family as brand, used for credit moments */
+  --color-banana: #ffd76a;
+  --color-banana-strong: #f5b840;
+  --color-banana-soft: rgba(255, 215, 106, 0.18);
+  --color-banana-ring: rgba(255, 215, 106, 0.44);
+  --color-banana-glow: rgba(255, 215, 106, 0.16);
+
+  /* Secondary — terracotta */
+  --color-accent-secondary: #e07b4c;
+  --color-accent-secondary-soft: rgba(224, 123, 76, 0.16);
+  --color-accent-secondary-ring: rgba(224, 123, 76, 0.4);
+  --color-secondary: var(--color-accent-secondary);
+  --color-secondary-soft: var(--color-accent-secondary-soft);
+  --color-secondary-ring: var(--color-accent-secondary-ring);
+
+  /* Jungle — decorative depth */
+  --color-jungle: #2d4a35;
+  --color-jungle-strong: #4a8362;
+  --color-jungle-soft: rgba(74, 131, 98, 0.16);
+  --color-jungle-deep: #16231a;
+  --color-jungle-ring: rgba(74, 131, 98, 0.34);
+  --color-jungle-glow: rgba(74, 131, 98, 0.14);
+
+  /* Status */
+  --color-success: #6fb98f;
+  --color-success-soft: rgba(111, 185, 143, 0.16);
+  --color-success-ring: rgba(111, 185, 143, 0.4);
+  --color-warning: #ff9d3d;
+  --color-warning-soft: rgba(255, 157, 61, 0.16);
+  --color-warning-ring: rgba(255, 157, 61, 0.4);
+  --color-danger: #ff6b6b;
+  --color-danger-soft: rgba(255, 107, 107, 0.14);
+  --color-danger-ring: rgba(255, 107, 107, 0.34);
+  --color-info: #6ee7ff;
+  --color-info-soft: rgba(110, 231, 255, 0.12);
+  --color-info-ring: rgba(110, 231, 255, 0.4);
+
+  /* Category swatches for action cards */
+  --color-cat-text: #f0b96e;
+  --color-cat-pdf: #e07b4c;
+  --color-cat-image: #d289b8;
+  --color-cat-ai: #6ee7ff;
+  --color-cat-translate: #6fb98f;
+
+  --color-cat-text-glow: rgba(240, 185, 110, 0.14);
+  --color-cat-pdf-glow: rgba(224, 123, 76, 0.14);
+  --color-cat-image-glow: rgba(210, 137, 184, 0.14);
+  --color-cat-ai-glow: rgba(110, 231, 255, 0.14);
+  --color-cat-translate-glow: rgba(111, 185, 143, 0.14);
+
+  /* Typography */
+  --font-sans:
+    'Heebo', 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    Roboto, 'Helvetica Neue', Arial, 'Arial Hebrew', sans-serif;
+  --font-mono:
+    ui-monospace, 'JetBrains Mono', 'Fira Code', SFMono-Regular, Menlo, Consolas, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+  --text-3xl: 2.5rem;
+  --text-4xl: 3.25rem;
+  --text-5xl: 4.25rem;
+  --text-6xl: 5.5rem;
+
+  --leading-tight: 1.1;
+  --leading-snug: 1.3;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.7;
+
+  --tracking-tight: -0.02em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.04em;
+  --tracking-wider: 0.12em;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-7: 2rem;
+  --space-8: 2.5rem;
+  --space-9: 3rem;
+  --space-10: 4rem;
+  --space-12: 6rem;
+
+  /* Radius */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+  --radius-2xl: 28px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 12px 28px rgba(0, 0, 0, 0.55);
+  --shadow-lg: 0 28px 70px rgba(0, 0, 0, 0.7);
+  --shadow-glow-primary:
+    0 0 0 1px var(--color-brand-ring), 0 16px 40px rgba(255, 215, 106, 0.22);
+  --shadow-glow-secondary:
+    0 0 0 1px var(--color-secondary-ring), 0 14px 36px rgba(224, 123, 76, 0.18);
+  --shadow-glow-jungle:
+    0 0 0 1px var(--color-jungle-ring), 0 14px 36px rgba(74, 131, 98, 0.2);
+  --shadow-glow-banana:
+    0 0 0 1px var(--color-banana-ring), 0 18px 44px rgba(255, 215, 106, 0.22);
+  --shadow-card:
+    0 1px 0 rgba(255, 215, 106, 0.04) inset,
+    0 12px 28px rgba(0, 0, 0, 0.45);
+  --shadow-card-hover:
+    0 1px 0 rgba(255, 215, 106, 0.08) inset,
+    0 24px 48px rgba(0, 0, 0, 0.55),
+    0 0 0 1px var(--color-brand-ring);
+
+  /* Layout */
+  --layout-sidebar-width: 264px;
+  --layout-topbar-height: 68px;
+  --layout-content-max: 1200px;
+  --layout-content-narrow: 760px;
+
+  /* Motion */
+  --ease-standard: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --duration-fast: 120ms;
+  --duration-base: 200ms;
+  --duration-slow: 320ms;
+
+  /* Z-index */
+  --z-sidebar: 20;
+  --z-topbar: 30;
+  --z-overlay: 40;
+  --z-modal: 50;
+}

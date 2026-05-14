@@ -1,0 +1,183 @@
+.pricing {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-9);
+}
+
+.pricing__header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  align-items: flex-start;
+  max-width: 64ch;
+}
+
+.pricing__title {
+  font-size: clamp(var(--text-2xl), 5vw, var(--text-4xl));
+  letter-spacing: var(--tracking-tight);
+}
+
+.pricing__lede {
+  font-size: var(--text-md);
+  color: var(--color-text-secondary);
+  line-height: var(--leading-relaxed);
+}
+
+.pricing__grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--space-5);
+}
+
+.pricing__pack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  padding: var(--space-7);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-xl);
+  background:
+    linear-gradient(180deg, var(--color-bg-surface-raised), var(--color-bg-surface));
+  box-shadow: var(--shadow-card);
+  position: relative;
+  transition:
+    border-color var(--duration-base) var(--ease-standard),
+    transform var(--duration-base) var(--ease-standard);
+}
+
+.pricing__pack:hover {
+  transform: translateY(-3px);
+  border-color: var(--color-banana-ring);
+}
+
+.pricing__pack--highlight {
+  border-color: var(--color-banana-ring);
+  background:
+    radial-gradient(circle at 100% 0%, var(--color-banana-soft), transparent 55%),
+    radial-gradient(circle at 0% 100%, var(--color-jungle-soft), transparent 55%),
+    linear-gradient(180deg, var(--color-bg-surface-raised), var(--color-bg-surface));
+  box-shadow: var(--shadow-glow-banana);
+}
+
+.pricing__pack--highlight::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--color-banana) 30%,
+    var(--color-banana-strong) 50%,
+    var(--color-banana) 70%,
+    transparent
+  );
+  border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+}
+
+.pricing__pack-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.pricing__pack-name {
+  font-size: var(--text-md);
+  font-weight: var(--weight-semibold);
+  color: var(--color-text-primary);
+  letter-spacing: var(--tracking-tight);
+}
+
+.pricing__pack-amount {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.pricing__pack-price {
+  font-size: var(--text-4xl);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--tracking-tight);
+  color: var(--color-text-primary);
+  line-height: 1;
+}
+
+.pricing__pack-credits {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+
+.pricing__pack-rate {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+  letter-spacing: 0;
+}
+
+.pricing__pack-features {
+  list-style: none;
+  margin: 0;
+  padding: var(--space-4) 0;
+  border-top: 1px solid var(--color-border-subtle);
+  border-bottom: 1px solid var(--color-border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.pricing__pack-feature {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+
+.pricing__pack-feature span:first-child {
+  color: var(--color-accent-primary);
+  margin-top: 1px;
+}
+
+.pricing__pack-cta {
+  display: block;
+}
+
+.pricing__faq {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.pricing__faq-title {
+  font-size: var(--text-xl);
+  letter-spacing: var(--tracking-tight);
+}
+
+.pricing__faq-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--space-5);
+}
+
+.pricing__faq-item {
+  padding: var(--space-5);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--color-bg-surface);
+}
+
+.pricing__faq-item h3 {
+  font-size: var(--text-md);
+  margin-bottom: var(--space-2);
+  color: var(--color-text-primary);
+}
+
+.pricing__faq-item p {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  line-height: var(--leading-normal);
+}
